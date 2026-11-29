@@ -48,12 +48,12 @@
   }
  ],
  "pos_sec": 1,
- "asof": "Nov 28 19:39 PT",
+ "asof": "Nov 28 20:11 PT",
  "start": 300.0,
  "equity": 302.4,
  "cash": 302.4,
- "scans": 38365,
- "seen": 190103,
+ "scans": 38370,
+ "seen": 190194,
  "passed": 50,
  "trades": 1,
  "wins": 1,
@@ -91,15 +91,15 @@
  "by_dex": [
   [
    "pumpfun",
-   157458
+   157534
   ],
   [
    "meteora",
-   16117
+   16124
   ],
   [
    "pumpswap",
-   11813
+   11819
   ],
   [
    "other/unknown",
@@ -115,7 +115,7 @@
   ],
   [
    "orca",
-   231
+   233
   ],
   [
    "pump-origin (other)",
@@ -125,15 +125,15 @@
  "kills": [
   [
    "volume_1h",
-   283108
+   283261
   ],
   [
    "liquidity",
-   36612
+   36628
   ],
   [
    "socials",
-   7520
+   7521
   ],
   [
    "copycat",
@@ -141,7 +141,7 @@
   ],
   [
    "lp_locked",
-   2549
+   2552
   ],
   [
    "thin_pool",
@@ -294,7 +294,7 @@
    "v": 302.4
   },
   {
-   "t": "19:39",
+   "t": "20:11",
    "v": 302.4
   }
  ],
@@ -316,14 +316,14 @@
  "agents": [
   {
    "name": "Scout",
-   "stat": "190103 pairs",
-   "text": "scan \u00b7 83 pairs, 0 new",
+   "stat": "190194 pairs",
+   "text": "scan \u00b7 91 pairs, 8 new",
    "tone": ""
   },
   {
    "name": "Filter",
    "stat": "100% killed",
-   "text": "killed UPSTREAM \u00b7 1h vol < $40k",
+   "text": "killed Band \u00b7 1h vol < $40k",
    "tone": "red"
   },
   {
@@ -346,168 +346,238 @@
   },
   {
    "name": "Logger",
-   "stat": "339282 why",
-   "text": "wrote 339282 reasons",
+   "stat": "339455 why",
+   "text": "wrote 339455 reasons",
    "tone": ""
   }
  ],
  "tail": [
   {
-   "t": "19:37",
+   "t": "20:09",
+   "ag": "SCOUT",
+   "text": "scan \u00b7 91 pairs, 20 new",
+   "tone": ""
+  },
+  {
+   "t": "20:09",
    "ag": "FILTER",
-   "text": "killed WAR \u00b7 liq < $25k",
+   "text": "killed Si \u00b7 liq < $25k",
    "tone": "red"
   },
   {
-   "t": "19:37",
+   "t": "20:09",
    "ag": "FILTER",
-   "text": "killed DIGGIT \u00b7 liq < $25k",
+   "text": "killed Si \u00b7 liq < $25k",
    "tone": "red"
   },
   {
-   "t": "19:37",
+   "t": "20:09",
    "ag": "FILTER",
-   "text": "killed ZEN \u00b7 liq < $25k",
+   "text": "killed REINDIH \u00b7 liq < $25k",
    "tone": "red"
   },
   {
-   "t": "19:37",
+   "t": "20:09",
    "ag": "FILTER",
-   "text": "killed ZEN \u00b7 no/dupe socials",
+   "text": "killed Samsung \u00b7 no/dupe socials",
    "tone": "red"
   },
   {
-   "t": "19:37",
+   "t": "20:09",
    "ag": "FILTER",
-   "text": "killed BURN \u00b7 liq < $25k",
+   "text": "killed PUMPBOY \u00b7 liq < $25k",
    "tone": "red"
   },
   {
-   "t": "19:37",
+   "t": "20:10",
    "ag": "LOGGER",
    "text": "error",
    "tone": ""
   },
   {
-   "t": "19:37",
-   "ag": "LOGGER",
-   "text": "error",
-   "tone": ""
-  },
-  {
-   "t": "19:38",
-   "ag": "FILTER",
-   "text": "killed BURN \u00b7 LP not locked",
-   "tone": "red"
-  },
-  {
-   "t": "19:38",
-   "ag": "LOGGER",
-   "text": "breaker_selftest",
-   "tone": ""
-  },
-  {
-   "t": "19:38",
+   "t": "20:10",
    "ag": "SCOUT",
-   "text": "scan \u00b7 83 pairs, 30 new",
+   "text": "scan \u00b7 91 pairs, 12 new",
    "tone": ""
   },
   {
-   "t": "19:38",
+   "t": "20:10",
    "ag": "FILTER",
-   "text": "killed HI \u00b7 liq < $25k",
+   "text": "killed WLFI \u00b7 liq < $25k",
    "tone": "red"
   },
   {
-   "t": "19:38",
-   "ag": "FILTER",
-   "text": "killed Cricket \u00b7 liq < $25k",
-   "tone": "red"
-  },
-  {
-   "t": "19:38",
-   "ag": "FILTER",
-   "text": "killed Cricket \u00b7 liq < $25k",
-   "tone": "red"
-  },
-  {
-   "t": "19:38",
+   "t": "20:10",
    "ag": "LOGGER",
-   "text": "rugcheck_health",
+   "text": "nearmiss_outcome",
    "tone": ""
   },
   {
-   "t": "19:38",
-   "ag": "SCOUT",
-   "text": "scan \u00b7 83 pairs, 0 new",
+   "t": "20:10",
+   "ag": "LOGGER",
+   "text": "nearmiss_outcome",
    "tone": ""
+  },
+  {
+   "t": "20:10",
+   "ag": "SCOUT",
+   "text": "scan \u00b7 91 pairs, 8 new",
+   "tone": ""
+  },
+  {
+   "t": "20:10",
+   "ag": "FILTER",
+   "text": "killed SI \u00b7 liq < $25k",
+   "tone": "red"
+  },
+  {
+   "t": "20:10",
+   "ag": "FILTER",
+   "text": "killed SI \u00b7 liq < $25k",
+   "tone": "red"
+  },
+  {
+   "t": "20:10",
+   "ag": "FILTER",
+   "text": "killed COMM \u00b7 liq < $25k",
+   "tone": "red"
   }
  ],
- "nkills": 339282,
+ "nkills": 339455,
  "mood": "sleepy",
  "kills_live": [
   {
-   "t": "19:38:27",
-   "sym": "UPSTREAM",
+   "t": "20:11:56",
+   "sym": "memechain",
+   "reason": "liquidity"
+  },
+  {
+   "t": "20:11:56",
+   "sym": "Rockstar",
+   "reason": "liquidity"
+  },
+  {
+   "t": "20:11:56",
+   "sym": "MoonBoy",
    "reason": "volume_1h"
   },
   {
-   "t": "19:38:27",
-   "sym": "UPSTREAM",
+   "t": "20:11:56",
+   "sym": "USAID",
+   "reason": "socials"
+  },
+  {
+   "t": "20:11:56",
+   "sym": "hati",
+   "reason": "liquidity"
+  },
+  {
+   "t": "20:11:56",
+   "sym": "HYPER",
    "reason": "volume_1h"
   },
   {
-   "t": "19:38:27",
-   "sym": "UPSTREAM",
+   "t": "20:11:56",
+   "sym": "BURN",
    "reason": "volume_1h"
   },
   {
-   "t": "19:38:27",
-   "sym": "UPSTREAM",
+   "t": "20:11:56",
+   "sym": "BROKE",
    "reason": "volume_1h"
   },
   {
-   "t": "19:38:27",
-   "sym": "UPSTREAM",
+   "t": "20:11:56",
+   "sym": "Fox",
    "reason": "volume_1h"
   },
   {
-   "t": "19:38:27",
-   "sym": "\u95f2\u9c7c",
+   "t": "20:11:56",
+   "sym": "SAVPIR",
    "reason": "volume_1h"
   },
   {
-   "t": "19:38:27",
-   "sym": "EMMA",
+   "t": "20:11:56",
+   "sym": "PUMPMAN",
    "reason": "volume_1h"
   },
   {
-   "t": "19:38:27",
-   "sym": "$AURA",
-   "reason": "volume_1h"
-  },
-  {
-   "t": "19:38:27",
-   "sym": "UPSTREAM",
-   "reason": "volume_1h"
-  },
-  {
-   "t": "19:38:27",
-   "sym": "ONESHOT",
-   "reason": "volume_1h"
-  },
-  {
-   "t": "19:38:27",
-   "sym": "chicNbutt",
-   "reason": "volume_1h"
-  },
-  {
-   "t": "19:38:27",
-   "sym": "UPSTREAM",
+   "t": "20:11:56",
+   "sym": "STLH",
    "reason": "volume_1h"
   }
  ],
  "watchlist": [
+  {
+   "why": "no or reused socials",
+   "sym": "USAID",
+   "price": 5.663e-05,
+   "mcap": null,
+   "dex": "pumpswap",
+   "t": "20:11",
+   "ts": 1795925516,
+   "near_miss": true
+  },
+  {
+   "why": "no or reused socials",
+   "sym": "Samsung",
+   "price": 3.204e-05,
+   "mcap": null,
+   "dex": "pumpswap",
+   "t": "20:09",
+   "ts": 1795925387,
+   "near_miss": true
+  },
+  {
+   "why": "LP not locked",
+   "sym": "MemeGuys",
+   "price": 0.0008532,
+   "mcap": null,
+   "dex": "pumpswap",
+   "t": "20:09",
+   "ts": 1795925370,
+   "near_miss": true
+  },
+  {
+   "why": "liquidity too low / unknown",
+   "sym": "DIGGIT",
+   "price": 1.493e-05,
+   "mcap": null,
+   "dex": "pumpfun",
+   "t": "20:09",
+   "ts": 1795925359,
+   "near_miss": true
+  },
+  {
+   "why": "liquidity too low / unknown",
+   "sym": "CAT",
+   "price": 1.418e-05,
+   "mcap": null,
+   "dex": "pumpfun",
+   "t": "20:09",
+   "ts": 1795925359,
+   "near_miss": true
+  },
+  {
+   "why": "liquidity too low / unknown",
+   "sym": "Burn",
+   "price": 2.35e-06,
+   "mcap": null,
+   "dex": "pumpfun",
+   "t": "20:09",
+   "ts": 1795925359,
+   "near_miss": true
+  },
+  {
+   "why": "LP not locked",
+   "sym": "Newari",
+   "price": 2.277e-05,
+   "mcap": null,
+   "dex": "meteora",
+   "t": "19:39",
+   "ts": 1795923578,
+   "near_miss": true
+  },
   {
    "why": "LP not locked",
    "sym": "BURN",
@@ -516,36 +586,6 @@
    "dex": "pumpswap",
    "t": "19:38",
    "ts": 1795923486,
-   "near_miss": true
-  },
-  {
-   "why": "no or reused socials",
-   "sym": "ZEN",
-   "price": 2.566e-05,
-   "mcap": null,
-   "dex": "pumpswap",
-   "t": "19:37",
-   "ts": 1795923475,
-   "near_miss": true
-  },
-  {
-   "why": "liquidity too low / unknown",
-   "sym": "GI",
-   "price": 3.939e-06,
-   "mcap": null,
-   "dex": "pumpfun",
-   "t": "19:37",
-   "ts": 1795923475,
-   "near_miss": true
-  },
-  {
-   "why": "liquidity too low / unknown",
-   "sym": "DIGGIT",
-   "price": 1.402e-05,
-   "mcap": null,
-   "dex": "pumpfun",
-   "t": "19:37",
-   "ts": 1795923475,
    "near_miss": true
   },
   {
@@ -559,53 +599,13 @@
    "near_miss": true
   },
   {
-   "why": "1h volume too low",
-   "sym": "FINAL",
-   "price": 0.008803,
-   "mcap": null,
-   "dex": "other/unknown",
-   "t": "19:37",
-   "ts": 1795923475,
-   "near_miss": true
-  },
-  {
    "why": "liquidity too low / unknown",
-   "sym": "WAR",
-   "price": 5.978e-06,
+   "sym": "GI",
+   "price": 3.939e-06,
    "mcap": null,
    "dex": "pumpfun",
    "t": "19:37",
    "ts": 1795923475,
-   "near_miss": true
-  },
-  {
-   "why": "1h volume too low",
-   "sym": "casino",
-   "price": null,
-   "mcap": null,
-   "dex": "pumpfun",
-   "t": "19:37",
-   "ts": 1795923475,
-   "near_miss": true
-  },
-  {
-   "why": "no or reused socials",
-   "sym": "MoonBoy",
-   "price": 1.651e-05,
-   "mcap": null,
-   "dex": "pumpswap",
-   "t": "19:07",
-   "ts": 1795921621,
-   "near_miss": true
-  },
-  {
-   "why": "liquidity too low / unknown",
-   "sym": "Anchor",
-   "price": 2.027e-06,
-   "mcap": null,
-   "dex": "pumpfun",
-   "t": "19:04",
-   "ts": 1795921495,
    "near_miss": true
   }
  ],
@@ -621,7 +621,7 @@
   "max_per_hour": 4
  },
  "funnel": {
-  "scanned": 190103,
+  "scanned": 190194,
   "passed_filters": 50,
   "scored_ok": 30,
   "entry_wait": 37,
@@ -763,15 +763,15 @@
   },
   {
    "h": "19",
-   "scans": 963,
-   "kills": 9604,
+   "scans": 964,
+   "kills": 9653,
    "trades": 0,
    "pnl": 0.0
   },
   {
    "h": "20",
-   "scans": 1297,
-   "kills": 13876,
+   "scans": 1301,
+   "kills": 14000,
    "trades": 0,
    "pnl": 0.0
   },
@@ -798,9 +798,9 @@
   }
  ],
  "agent_activity": {
-  "LOGGER": 21,
-  "SCOUT": 12,
-  "FILTER": 319
+  "LOGGER": 14,
+  "SCOUT": 8,
+  "FILTER": 248
  },
  "rug_list": {
   "count": 445,
@@ -835,42 +835,42 @@
  },
  "market_mood": {
   "mood": "neutral",
-  "sol_h1": 0.07,
-  "sol_h24": -1.9,
+  "sol_h1": -0.34,
+  "sol_h24": -1.85,
   "size_mult": 1.0,
-  "gauge": 40
+  "gauge": 41
  },
  "latency": {
-  "scan_s_avg": 0.6,
-  "scan_s_last": 0.0,
+  "scan_s_avg": 1.5,
+  "scan_s_last": 16.7,
   "pos_check_s": 1,
   "ws_last_event_s": null
  },
  "sources": {
   "api.dexscreener.com": {
-   "ok_rate": 1.0,
+   "ok_rate": 0.98,
    "ms": 75,
-   "err": 0
-  },
-  "api.geckoterminal.com": {
-   "ok_rate": 0.67,
-   "ms": 79,
    "err": 1
   },
+  "api.geckoterminal.com": {
+   "ok_rate": 0.77,
+   "ms": 67,
+   "err": 3
+  },
   "api.rugcheck.xyz": {
-   "ok_rate": 0.11,
+   "ok_rate": 0.04,
    "ms": 269,
-   "err": 8
+   "err": 23
   },
   "api.mainnet-beta.solana.com": {
-   "ok_rate": 0.67,
-   "ms": 3209,
-   "err": 2
+   "ok_rate": 0.61,
+   "ms": 2781,
+   "err": 7
   },
   "solana-rpc.publicnode.com": {
-   "ok_rate": 0.6,
+   "ok_rate": 0.66,
    "ms": 77,
-   "err": 4
+   "err": 10
   },
   "lite-api.jup.ag": {
    "ok_rate": 0.0,
@@ -944,16 +944,16 @@
  },
  "speed": {
   "decision_s": {
-   "avg": 0.12,
-   "p90": 0.15,
-   "n": 30
+   "avg": 0.35,
+   "p90": 0.39,
+   "n": 135
   },
   "deep_check_s": {
-   "avg": 0.2,
-   "max": 11.67,
-   "n": 75
+   "avg": 0.0,
+   "max": 0.07,
+   "n": 100
   },
-  "inflight": 0,
+  "inflight": 5,
   "workers": 6,
   "ws_wake": true
  },
@@ -1093,49 +1093,35 @@
   "39 Telegram/X alerts"
  ],
  "fomo_wallet": {
-  "total_usd": 5.0,
+  "total_usd": 5.03,
   "top": [
    {
     "sym": "WASTED",
-    "usd": 1.57
+    "usd": 1.59
    },
    {
     "sym": "DCTY",
-    "usd": 1.08
+    "usd": 1.11
    },
    {
     "sym": "SOL",
     "usd": 0.1
    }
   ],
-  "at": "18:46"
+  "at": "20:09"
  },
  "paper": true,
- "updated_at": "2026-11-29T03:39:30+00:00",
+ "updated_at": "2026-11-29T04:12:01+00:00",
  "heartbeat": {
-  "at": "2026-11-29T03:39:30+00:00",
+  "at": "2026-11-29T04:12:01+00:00",
   "runner_alive": true,
-  "runner_last_beat_s": 3,
+  "runner_last_beat_s": 1,
   "pending_entries": 0,
   "live_feed": false,
   "live_feed_events": 0,
   "publish_every_s": 180
  },
  "ryder_events": [
-  {
-   "id": 385397,
-   "t": 1795920394,
-   "kind": "rug_dodged",
-   "sym": "AI",
-   "reason": "lp_locked"
-  },
-  {
-   "id": 385443,
-   "t": 1795920461,
-   "kind": "rug_dodged",
-   "sym": "ZEN",
-   "reason": "lp_locked"
-  },
   {
    "id": 385529,
    "t": 1795921498,
@@ -1148,6 +1134,27 @@
    "t": 1795923486,
    "kind": "rug_dodged",
    "sym": "BURN",
+   "reason": "lp_locked"
+  },
+  {
+   "id": 385708,
+   "t": 1795923578,
+   "kind": "rug_dodged",
+   "sym": "Newari",
+   "reason": "lp_locked"
+  },
+  {
+   "id": 385758,
+   "t": 1795925367,
+   "kind": "rug_dodged",
+   "sym": "peanooh",
+   "reason": "lp_locked"
+  },
+  {
+   "id": 385759,
+   "t": 1795925370,
+   "kind": "rug_dodged",
+   "sym": "MemeGuys",
    "reason": "lp_locked"
   }
  ],
@@ -1200,31 +1207,31 @@
  },
  "skip_tally": {
   "hours": 24,
-  "total": 10537,
+  "total": 10352,
   "buckets": [
    [
     "Volume too low",
-    8693
+    8537
    ],
    [
     "Liquidity too low",
-    1365
+    1357
    ],
    [
     "No socials",
-    159
+    149
    ],
    [
     "Copycat / scam name",
-    101
+    95
    ],
    [
     "LP not locked",
-    164
+    162
    ],
    [
     "Bundled / top holders",
-    41
+    38
    ],
    [
     "Dev / contract risk",
