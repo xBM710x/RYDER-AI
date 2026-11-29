@@ -48,12 +48,12 @@
   }
  ],
  "pos_sec": 1,
- "asof": "Nov 28 16:40 PT",
+ "asof": "Nov 28 16:47 PT",
  "start": 300.0,
  "equity": 302.4,
  "cash": 302.4,
- "scans": 38289,
- "seen": 189331,
+ "scans": 38294,
+ "seen": 189421,
  "passed": 50,
  "trades": 1,
  "wins": 1,
@@ -91,27 +91,27 @@
  "by_dex": [
   [
    "pumpfun",
-   156802
+   156873
   ],
   [
    "meteora",
-   16078
+   16080
   ],
   [
    "pumpswap",
-   11757
+   11766
   ],
   [
    "letsbonk",
-   1958
+   1963
   ],
   [
    "other/unknown",
-   1955
+   1957
   ],
   [
    "raydium",
-   543
+   544
   ],
   [
    "orca",
@@ -125,15 +125,15 @@
  "kills": [
   [
    "volume_1h",
-   281811
+   281951
   ],
   [
    "liquidity",
-   36433
+   36444
   ],
   [
    "socials",
-   7501
+   7502
   ],
   [
    "copycat",
@@ -141,11 +141,11 @@
   ],
   [
    "lp_locked",
-   2521
+   2526
   ],
   [
    "thin_pool",
-   1521
+   1523
   ],
   [
    "top10",
@@ -294,7 +294,7 @@
    "v": 302.4
   },
   {
-   "t": "16:40",
+   "t": "16:47",
    "v": 302.4
   }
  ],
@@ -316,14 +316,14 @@
  "agents": [
   {
    "name": "Scout",
-   "stat": "189331 pairs",
-   "text": "scan \u00b7 93 pairs, 20 new",
+   "stat": "189421 pairs",
+   "text": "scan \u00b7 77 pairs, 0 new",
    "tone": ""
   },
   {
    "name": "Filter",
    "stat": "100% killed",
-   "text": "killed Cooked \u00b7 1h vol < $40k",
+   "text": "killed HALO \u00b7 LP not locked",
    "tone": "red"
   },
   {
@@ -346,168 +346,198 @@
   },
   {
    "name": "Logger",
-   "stat": "337748 why",
-   "text": "wrote 337748 reasons",
+   "stat": "337907 why",
+   "text": "wrote 337907 reasons",
    "tone": ""
   }
  ],
  "tail": [
   {
-   "t": "16:38",
+   "t": "16:45",
+   "ag": "LOGGER",
+   "text": "error",
+   "tone": ""
+  },
+  {
+   "t": "16:45",
+   "ag": "LOGGER",
+   "text": "error",
+   "tone": ""
+  },
+  {
+   "t": "16:45",
    "ag": "FILTER",
-   "text": "killed SS \u00b7 LP not locked",
+   "text": "killed BTCButt \u00b7 LP not locked",
    "tone": "red"
   },
   {
-   "t": "16:38",
+   "t": "16:45",
+   "ag": "FILTER",
+   "text": "killed MoonBoy \u00b7 LP not locked",
+   "tone": "red"
+  },
+  {
+   "t": "16:45",
+   "ag": "FILTER",
+   "text": "killed NINE \u00b7 LP not locked",
+   "tone": "red"
+  },
+  {
+   "t": "16:45",
    "ag": "LOGGER",
    "text": "breaker_selftest",
    "tone": ""
   },
   {
-   "t": "16:39",
+   "t": "16:45",
    "ag": "SCOUT",
-   "text": "scan \u00b7 91 pairs, 19 new",
+   "text": "scan \u00b7 93 pairs, 0 new",
    "tone": ""
   },
   {
-   "t": "16:39",
-   "ag": "FILTER",
-   "text": "killed Moon \u00b7 liq < $25k",
-   "tone": "red"
-  },
-  {
-   "t": "16:39",
-   "ag": "FILTER",
-   "text": "killed Gemini \u00b7 liq < $25k",
-   "tone": "red"
-  },
-  {
-   "t": "16:39",
-   "ag": "FILTER",
-   "text": "killed DOOMER \u00b7 liq < $25k",
-   "tone": "red"
-  },
-  {
-   "t": "16:39",
+   "t": "16:46",
    "ag": "LOGGER",
    "text": "rugcheck_health",
    "tone": ""
   },
   {
-   "t": "16:39",
+   "t": "16:46",
    "ag": "SCOUT",
-   "text": "scan \u00b7 93 pairs, 20 new",
+   "text": "scan \u00b7 77 pairs, 24 new",
    "tone": ""
   },
   {
-   "t": "16:39",
+   "t": "16:46",
    "ag": "FILTER",
-   "text": "killed ELIZABETH \u00b7 liq < $25k",
+   "text": "killed budi \u00b7 liq < $25k",
    "tone": "red"
   },
   {
-   "t": "16:39",
+   "t": "16:46",
    "ag": "FILTER",
-   "text": "killed MEME \u00b7 liq < $25k",
+   "text": "killed DOOM \u00b7 liq < $25k",
    "tone": "red"
   },
   {
-   "t": "16:40",
+   "t": "16:46",
+   "ag": "FILTER",
+   "text": "killed BLOCKED \u00b7 liq < $25k",
+   "tone": "red"
+  },
+  {
+   "t": "16:46",
+   "ag": "FILTER",
+   "text": "killed DOOM \u00b7 liq < $25k",
+   "tone": "red"
+  },
+  {
+   "t": "16:46",
+   "ag": "FILTER",
+   "text": "killed HALO \u00b7 LP not locked",
+   "tone": "red"
+  },
+  {
+   "t": "16:46",
    "ag": "SCOUT",
-   "text": "scan \u00b7 93 pairs, 20 new",
+   "text": "scan \u00b7 77 pairs, 0 new",
    "tone": ""
-  },
-  {
-   "t": "16:40",
-   "ag": "FILTER",
-   "text": "killed VIRGIN \u00b7 liq < $25k",
-   "tone": "red"
-  },
-  {
-   "t": "16:40",
-   "ag": "FILTER",
-   "text": "killed UndoCat \u00b7 liq < $25k",
-   "tone": "red"
-  },
-  {
-   "t": "16:40",
-   "ag": "FILTER",
-   "text": "killed UndoCat \u00b7 no/dupe socials",
-   "tone": "red"
-  },
-  {
-   "t": "16:40",
-   "ag": "FILTER",
-   "text": "killed Bobby \u00b7 liq < $25k",
-   "tone": "red"
   }
  ],
- "nkills": 337748,
+ "nkills": 337907,
  "mood": "sleepy",
  "kills_live": [
   {
-   "t": "16:40:04",
-   "sym": "CEO",
+   "t": "16:46:13",
+   "sym": "DICE",
    "reason": "volume_1h"
   },
   {
-   "t": "16:40:04",
-   "sym": "ELIZABETH",
+   "t": "16:46:13",
+   "sym": "GTA",
    "reason": "volume_1h"
   },
   {
-   "t": "16:40:04",
-   "sym": "BROKE",
+   "t": "16:46:13",
+   "sym": "$BWIZ",
    "reason": "volume_1h"
   },
   {
-   "t": "16:40:04",
-   "sym": "FERSPE",
+   "t": "16:46:13",
+   "sym": "$COIN",
    "reason": "volume_1h"
   },
   {
-   "t": "16:40:04",
-   "sym": "NVIDIA",
+   "t": "16:46:13",
+   "sym": "$BWIZ",
    "reason": "volume_1h"
   },
   {
-   "t": "16:40:04",
-   "sym": "$AURA",
-   "reason": "volume_1h"
-  },
-  {
-   "t": "16:40:04",
-   "sym": "SNAP",
-   "reason": "volume_1h"
-  },
-  {
-   "t": "16:40:04",
-   "sym": "DOOYET",
-   "reason": "volume_1h"
-  },
-  {
-   "t": "16:40:04",
-   "sym": "UndoCat",
-   "reason": "socials"
-  },
-  {
-   "t": "16:40:04",
-   "sym": "Acu\u00f1\ud83e\udec6",
-   "reason": "volume_1h"
-  },
-  {
-   "t": "16:40:04",
-   "sym": "Bobby",
+   "t": "16:46:13",
+   "sym": "DOOM",
    "reason": "liquidity"
   },
   {
-   "t": "16:40:04",
-   "sym": "Cooked",
+   "t": "16:46:13",
+   "sym": "MOAR",
    "reason": "volume_1h"
+  },
+  {
+   "t": "16:46:13",
+   "sym": "ChungLi",
+   "reason": "volume_1h"
+  },
+  {
+   "t": "16:46:13",
+   "sym": "Grokcopy",
+   "reason": "volume_1h"
+  },
+  {
+   "t": "16:46:13",
+   "sym": "DOOM",
+   "reason": "volume_1h"
+  },
+  {
+   "t": "16:46:13",
+   "sym": "sol",
+   "reason": "volume_1h"
+  },
+  {
+   "t": "16:46:17",
+   "sym": "HALO",
+   "reason": "lp_locked"
   }
  ],
  "watchlist": [
+  {
+   "why": "LP not locked",
+   "sym": "HALO",
+   "price": 2.007e-05,
+   "mcap": null,
+   "dex": "meteora",
+   "t": "16:46",
+   "ts": 1795913177,
+   "near_miss": true
+  },
+  {
+   "why": "LP not locked",
+   "sym": "BTCButt",
+   "price": 0.0004388,
+   "mcap": null,
+   "dex": "pumpswap",
+   "t": "16:45",
+   "ts": 1795913117,
+   "near_miss": true
+  },
+  {
+   "why": "no or reused socials",
+   "sym": "CASHR",
+   "price": 2.741e-05,
+   "mcap": null,
+   "dex": "raydium",
+   "t": "16:45",
+   "ts": 1795913112,
+   "near_miss": true
+  },
   {
    "why": "no or reused socials",
    "sym": "UndoCat",
@@ -549,16 +579,6 @@
    "near_miss": true
   },
   {
-   "why": "more sells than buys",
-   "sym": "alidade",
-   "price": 1.922e-05,
-   "mcap": null,
-   "dex": "pumpswap",
-   "t": "16:38",
-   "ts": 1795912711,
-   "near_miss": true
-  },
-  {
    "why": "liquidity too low / unknown",
    "sym": "QUANT",
    "price": 3.989e-06,
@@ -587,26 +607,6 @@
    "t": "16:38",
    "ts": 1795912711,
    "near_miss": true
-  },
-  {
-   "why": "liquidity too low / unknown",
-   "sym": "Gemma",
-   "price": 5.062e-06,
-   "mcap": null,
-   "dex": "pumpfun",
-   "t": "16:38",
-   "ts": 1795912711,
-   "near_miss": true
-  },
-  {
-   "why": "LP not locked",
-   "sym": "FAUCET",
-   "price": 2.531e-05,
-   "mcap": null,
-   "dex": "meteora",
-   "t": "16:07",
-   "ts": 1795910857,
-   "near_miss": true
   }
  ],
  "reentry_watch": [],
@@ -621,7 +621,7 @@
   "max_per_hour": 4
  },
  "funnel": {
-  "scanned": 189331,
+  "scanned": 189421,
   "passed_filters": 50,
   "scored_ok": 30,
   "entry_wait": 37,
@@ -742,8 +742,8 @@
   },
   {
    "h": "16",
-   "scans": 1787,
-   "kills": 17677,
+   "scans": 1792,
+   "kills": 17836,
    "trades": 0,
    "pnl": 0.0
   },
@@ -799,8 +799,8 @@
  ],
  "agent_activity": {
   "LOGGER": 24,
-  "SCOUT": 14,
-  "FILTER": 375
+  "SCOUT": 15,
+  "FILTER": 415
  },
  "rug_list": {
   "count": 444,
@@ -836,41 +836,41 @@
  "market_mood": {
   "mood": "neutral",
   "sol_h1": -0.62,
-  "sol_h24": -2.14,
+  "sol_h24": -2.21,
   "size_mult": 1.0,
   "gauge": 39
  },
  "latency": {
-  "scan_s_avg": 0.4,
-  "scan_s_last": 0.2,
+  "scan_s_avg": 1.0,
+  "scan_s_last": 0.0,
   "pos_check_s": 1,
   "ws_last_event_s": null
  },
  "sources": {
   "api.dexscreener.com": {
    "ok_rate": 1.0,
-   "ms": 64,
+   "ms": 81,
    "err": 0
   },
   "api.geckoterminal.com": {
-   "ok_rate": 0.86,
-   "ms": 44,
-   "err": 1
+   "ok_rate": 1.0,
+   "ms": 48,
+   "err": 0
   },
   "api.rugcheck.xyz": {
-   "ok_rate": 0.73,
-   "ms": 356,
-   "err": 3
+   "ok_rate": 0.62,
+   "ms": 357,
+   "err": 5
   },
   "api.mainnet-beta.solana.com": {
    "ok_rate": 0.0,
    "ms": 0.0,
-   "err": 4
+   "err": 3
   },
   "solana-rpc.publicnode.com": {
-   "ok_rate": 0.71,
-   "ms": 73,
-   "err": 4
+   "ok_rate": 0.81,
+   "ms": 84,
+   "err": 5
   },
   "lite-api.jup.ag": {
    "ok_rate": 0.0,
@@ -944,13 +944,13 @@
  },
  "speed": {
   "decision_s": {
-   "avg": 0.68,
-   "p90": 0.43,
-   "n": 83
+   "avg": 123.19,
+   "p90": 0.47,
+   "n": 71
   },
   "deep_check_s": {
-   "avg": 0.0,
-   "max": 0.12,
+   "avg": 0.4,
+   "max": 14.86,
    "n": 100
   },
   "inflight": 0,
@@ -1111,59 +1111,17 @@
   "at": "02:40"
  },
  "paper": true,
- "updated_at": "2026-11-29T00:40:13+00:00",
+ "updated_at": "2026-11-29T00:47:26+00:00",
  "heartbeat": {
-  "at": "2026-11-29T00:40:13+00:00",
+  "at": "2026-11-29T00:47:26+00:00",
   "runner_alive": true,
-  "runner_last_beat_s": 4,
+  "runner_last_beat_s": 13,
   "pending_entries": 0,
   "live_feed": false,
   "live_feed_events": 0,
   "publish_every_s": 180
  },
  "ryder_events": [
-  {
-   "id": 383595,
-   "t": 1795909341,
-   "kind": "rug_dodged",
-   "sym": "KarenBench",
-   "reason": "copycat"
-  },
-  {
-   "id": 383618,
-   "t": 1795909341,
-   "kind": "rug_dodged",
-   "sym": "KarenBench",
-   "reason": "copycat"
-  },
-  {
-   "id": 383624,
-   "t": 1795909341,
-   "kind": "rug_dodged",
-   "sym": "KarenBench",
-   "reason": "copycat"
-  },
-  {
-   "id": 383677,
-   "t": 1795909341,
-   "kind": "rug_dodged",
-   "sym": "KarenBench",
-   "reason": "copycat"
-  },
-  {
-   "id": 383686,
-   "t": 1795909358,
-   "kind": "rug_dodged",
-   "sym": "Deg",
-   "reason": "lp_locked"
-  },
-  {
-   "id": 383687,
-   "t": 1795909361,
-   "kind": "rug_dodged",
-   "sym": "SIS",
-   "reason": "lp_locked"
-  },
   {
    "id": 383778,
    "t": 1795910818,
@@ -1197,6 +1155,41 @@
    "t": 1795912730,
    "kind": "rug_dodged",
    "sym": "SS",
+   "reason": "lp_locked"
+  },
+  {
+   "id": 384121,
+   "t": 1795913113,
+   "kind": "rug_dodged",
+   "sym": "Optimus",
+   "reason": "lp_locked"
+  },
+  {
+   "id": 384124,
+   "t": 1795913117,
+   "kind": "rug_dodged",
+   "sym": "BTCButt",
+   "reason": "lp_locked"
+  },
+  {
+   "id": 384125,
+   "t": 1795913125,
+   "kind": "rug_dodged",
+   "sym": "MoonBoy",
+   "reason": "lp_locked"
+  },
+  {
+   "id": 384126,
+   "t": 1795913127,
+   "kind": "rug_dodged",
+   "sym": "NINE",
+   "reason": "lp_locked"
+  },
+  {
+   "id": 384172,
+   "t": 1795913177,
+   "kind": "rug_dodged",
+   "sym": "HALO",
    "reason": "lp_locked"
   }
  ],
@@ -1249,19 +1242,19 @@
  },
  "skip_tally": {
   "hours": 24,
-  "total": 10394,
+  "total": 10553,
   "buckets": [
    [
     "Volume too low",
-    8511
+    8651
    ],
    [
     "Liquidity too low",
-    1358
+    1371
    ],
    [
     "No socials",
-    182
+    183
    ],
    [
     "Copycat / scam name",
@@ -1269,7 +1262,7 @@
    ],
    [
     "LP not locked",
-    158
+    163
    ],
    [
     "Bundled / top holders",
