@@ -48,12 +48,12 @@
   }
  ],
  "pos_sec": 1,
- "asof": "Nov 28 22:06 PT",
+ "asof": "Nov 28 22:11 PT",
  "start": 300.0,
  "equity": 302.4,
  "cash": 302.4,
- "scans": 38415,
- "seen": 190629,
+ "scans": 38423,
+ "seen": 190686,
  "passed": 50,
  "trades": 1,
  "wins": 1,
@@ -91,19 +91,19 @@
  "by_dex": [
   [
    "pumpfun",
-   157881
+   157929
   ],
   [
    "meteora",
-   16157
+   16160
   ],
   [
    "pumpswap",
-   11863
+   11867
   ],
   [
    "other/unknown",
-   1974
+   1976
   ],
   [
    "letsbonk",
@@ -125,15 +125,15 @@
  "kills": [
   [
    "volume_1h",
-   283976
+   284065
   ],
   [
    "liquidity",
-   36729
+   36738
   ],
   [
    "socials",
-   7550
+   7552
   ],
   [
    "copycat",
@@ -294,7 +294,7 @@
    "v": 302.4
   },
   {
-   "t": "22:06",
+   "t": "22:11",
    "v": 302.4
   }
  ],
@@ -316,14 +316,14 @@
  "agents": [
   {
    "name": "Scout",
-   "stat": "190629 pairs",
-   "text": "scan \u00b7 91 pairs, 0 new",
+   "stat": "190686 pairs",
+   "text": "scan \u00b7 80 pairs, 0 new",
    "tone": ""
   },
   {
    "name": "Filter",
    "stat": "100% killed",
-   "text": "killed \u30cf\u30af\u304f\u3093 \u00b7 1h vol < $40k",
+   "text": "killed tremps \u00b7 liq < $25k",
    "tone": "red"
   },
   {
@@ -346,168 +346,188 @@
   },
   {
    "name": "Logger",
-   "stat": "340315 why",
-   "text": "wrote 340315 reasons",
+   "stat": "340415 why",
+   "text": "wrote 340415 reasons",
    "tone": ""
   }
  ],
  "tail": [
   {
-   "t": "22:06",
+   "t": "22:09",
+   "ag": "FILTER",
+   "text": "killed DOOYET \u00b7 liq < $25k",
+   "tone": "red"
+  },
+  {
+   "t": "22:09",
    "ag": "SCOUT",
-   "text": "scan \u00b7 91 pairs, 40 new",
+   "text": "scan \u00b7 89 pairs, 0 new",
    "tone": ""
   },
   {
-   "t": "22:06",
+   "t": "22:10",
+   "ag": "SCOUT",
+   "text": "scan \u00b7 81 pairs, 30 new",
+   "tone": ""
+  },
+  {
+   "t": "22:10",
    "ag": "FILTER",
-   "text": "killed MC \u00b7 liq < $25k",
+   "text": "killed SI \u00b7 liq < $25k",
    "tone": "red"
   },
   {
-   "t": "22:06",
+   "t": "22:10",
    "ag": "FILTER",
-   "text": "killed LION \u00b7 liq < $25k",
+   "text": "killed cap \u00b7 liq < $25k",
    "tone": "red"
   },
   {
-   "t": "22:06",
-   "ag": "FILTER",
-   "text": "killed BLACK \u00b7 liq < $25k",
-   "tone": "red"
-  },
-  {
-   "t": "22:06",
-   "ag": "FILTER",
-   "text": "killed BLACK \u00b7 liq < $25k",
-   "tone": "red"
-  },
-  {
-   "t": "22:06",
-   "ag": "FILTER",
-   "text": "killed LION \u00b7 liq < $25k",
-   "tone": "red"
-  },
-  {
-   "t": "22:06",
-   "ag": "FILTER",
-   "text": "killed Red \u00b7 liq < $25k",
-   "tone": "red"
-  },
-  {
-   "t": "22:06",
-   "ag": "FILTER",
-   "text": "killed Chance \u00b7 copycat",
-   "tone": "red"
-  },
-  {
-   "t": "22:06",
-   "ag": "FILTER",
-   "text": "killed cashamon \u00b7 liq < $25k",
-   "tone": "red"
-  },
-  {
-   "t": "22:06",
+   "t": "22:10",
    "ag": "FILTER",
    "text": "killed MoonGirl \u00b7 no/dupe socials",
    "tone": "red"
   },
   {
-   "t": "22:06",
+   "t": "22:10",
    "ag": "FILTER",
-   "text": "killed LOCK \u00b7 liq < $25k",
+   "text": "killed SOLAMI \u00b7 liq < $25k",
    "tone": "red"
   },
   {
-   "t": "22:06",
+   "t": "22:10",
+   "ag": "FILTER",
+   "text": "killed SpaceX \u00b7 liq < $25k",
+   "tone": "red"
+  },
+  {
+   "t": "22:10",
+   "ag": "FILTER",
+   "text": "killed ANGELA\u5bf67 \u00b7 no/dupe socials",
+   "tone": "red"
+  },
+  {
+   "t": "22:10",
+   "ag": "FILTER",
+   "text": "killed OPNW \u00b7 liq < $25k",
+   "tone": "red"
+  },
+  {
+   "t": "22:10",
+   "ag": "FILTER",
+   "text": "killed tremps \u00b7 liq < $25k",
+   "tone": "red"
+  },
+  {
+   "t": "22:10",
    "ag": "LOGGER",
-   "text": "rugcheck_health",
+   "text": "nearmiss_outcome",
    "tone": ""
   },
   {
-   "t": "22:06",
+   "t": "22:10",
+   "ag": "LOGGER",
+   "text": "nearmiss_outcome",
+   "tone": ""
+  },
+  {
+   "t": "22:10",
    "ag": "SCOUT",
-   "text": "scan \u00b7 91 pairs, 0 new",
+   "text": "scan \u00b7 81 pairs, 0 new",
    "tone": ""
   },
   {
-   "t": "22:06",
-   "ag": "LOGGER",
-   "text": "error",
-   "tone": ""
-  },
-  {
-   "t": "22:06",
-   "ag": "LOGGER",
-   "text": "error",
+   "t": "22:11",
+   "ag": "SCOUT",
+   "text": "scan \u00b7 80 pairs, 0 new",
    "tone": ""
   }
  ],
- "nkills": 340315,
+ "nkills": 340415,
  "mood": "sleepy",
  "kills_live": [
   {
-   "t": "22:06:13",
-   "sym": "SCRVAN",
+   "t": "22:10:21",
+   "sym": "KCBTC",
    "reason": "volume_1h"
   },
   {
-   "t": "22:06:13",
-   "sym": "SLIP",
+   "t": "22:10:21",
+   "sym": "MEOW2",
    "reason": "volume_1h"
   },
   {
-   "t": "22:06:13",
-   "sym": "Macron",
+   "t": "22:10:21",
+   "sym": "ANGELA\u5bf67",
+   "reason": "socials"
+  },
+  {
+   "t": "22:10:21",
+   "sym": "JUSTINZ8L3A",
    "reason": "volume_1h"
   },
   {
-   "t": "22:06:13",
-   "sym": "BONKLET",
+   "t": "22:10:21",
+   "sym": "OPNW",
+   "reason": "liquidity"
+  },
+  {
+   "t": "22:10:21",
+   "sym": "$RELAX",
    "reason": "volume_1h"
   },
   {
-   "t": "22:06:13",
-   "sym": "SAVPIR",
+   "t": "22:10:21",
+   "sym": "HOUSTON",
    "reason": "volume_1h"
   },
   {
-   "t": "22:06:13",
-   "sym": "QUOK",
+   "t": "22:10:21",
+   "sym": "CHIMP",
    "reason": "volume_1h"
   },
   {
-   "t": "22:06:13",
+   "t": "22:10:21",
+   "sym": "MONY",
+   "reason": "volume_1h"
+  },
+  {
+   "t": "22:10:21",
+   "sym": "wind",
+   "reason": "volume_1h"
+  },
+  {
+   "t": "22:10:21",
    "sym": "kittylick",
    "reason": "volume_1h"
   },
   {
-   "t": "22:06:13",
-   "sym": "SpaceXSI",
-   "reason": "volume_1h"
-  },
-  {
-   "t": "22:06:13",
-   "sym": "NEWYEAR",
-   "reason": "volume_1h"
-  },
-  {
-   "t": "22:06:13",
-   "sym": "FERSPE",
-   "reason": "volume_1h"
-  },
-  {
-   "t": "22:06:13",
-   "sym": "BLACK",
-   "reason": "volume_1h"
-  },
-  {
-   "t": "22:06:13",
-   "sym": "\u30cf\u30af\u304f\u3093",
-   "reason": "volume_1h"
+   "t": "22:10:21",
+   "sym": "tremps",
+   "reason": "liquidity"
   }
  ],
  "watchlist": [
+  {
+   "why": "no or reused socials",
+   "sym": "MoonGirl",
+   "price": 1.538e-07,
+   "mcap": null,
+   "dex": "pumpswap",
+   "t": "22:10",
+   "ts": 1795932621,
+   "near_miss": true
+  },
+  {
+   "why": "no or reused socials",
+   "sym": "ANGELA\u5bf67",
+   "price": 8.059e-06,
+   "mcap": null,
+   "dex": "pumpswap",
+   "t": "22:10",
+   "ts": 1795932621,
+   "near_miss": true
+  },
   {
    "why": "no or reused socials",
    "sym": "MoonGirl",
@@ -587,26 +607,6 @@
    "t": "21:35",
    "ts": 1795930516,
    "near_miss": true
-  },
-  {
-   "why": "liquidity too low / unknown",
-   "sym": "nothing",
-   "price": 2.075e-06,
-   "mcap": null,
-   "dex": "pumpfun",
-   "t": "21:34",
-   "ts": 1795930457,
-   "near_miss": true
-  },
-  {
-   "why": "no or reused socials",
-   "sym": "RIZZMAS3",
-   "price": 8.313e-06,
-   "mcap": null,
-   "dex": "meteora",
-   "t": "21:34",
-   "ts": 1795930457,
-   "near_miss": true
   }
  ],
  "reentry_watch": [],
@@ -621,7 +621,7 @@
   "max_per_hour": 4
  },
  "funnel": {
-  "scanned": 190629,
+  "scanned": 190686,
   "passed_filters": 50,
   "scored_ok": 30,
   "entry_wait": 37,
@@ -784,8 +784,8 @@
   },
   {
    "h": "22",
-   "scans": 1507,
-   "kills": 14947,
+   "scans": 1515,
+   "kills": 15047,
    "trades": 0,
    "pnl": 0.0
   },
@@ -798,9 +798,9 @@
   }
  ],
  "agent_activity": {
-  "LOGGER": 23,
-  "SCOUT": 11,
-  "FILTER": 218
+  "LOGGER": 27,
+  "SCOUT": 19,
+  "FILTER": 318
  },
  "rug_list": {
   "count": 445,
@@ -835,37 +835,37 @@
  },
  "market_mood": {
   "mood": "neutral",
-  "sol_h1": 0.71,
-  "sol_h24": -0.25,
+  "sol_h1": 0.5,
+  "sol_h24": -0.46,
   "size_mult": 1.0,
-  "gauge": 49
+  "gauge": 48
  },
  "latency": {
-  "scan_s_avg": 0.9,
-  "scan_s_last": 0.5,
+  "scan_s_avg": 0.6,
+  "scan_s_last": 0.7,
   "pos_check_s": 1,
-  "ws_last_event_s": null
+  "ws_last_event_s": 118
  },
  "sources": {
   "api.dexscreener.com": {
    "ok_rate": 1.0,
-   "ms": 70,
+   "ms": 92,
    "err": 0
   },
   "api.geckoterminal.com": {
-   "ok_rate": 0.67,
-   "ms": 32,
-   "err": 1
+   "ok_rate": 0.64,
+   "ms": 41,
+   "err": 4
   },
   "api.rugcheck.xyz": {
-   "ok_rate": 0.11,
+   "ok_rate": 0.05,
    "ms": 268,
-   "err": 8
+   "err": 20
   },
   "api.mainnet-beta.solana.com": {
-   "ok_rate": 0.83,
+   "ok_rate": 0.79,
    "ms": 311,
-   "err": 3
+   "err": 4
   },
   "lite-api.jup.ag": {
    "ok_rate": 0.0,
@@ -873,9 +873,9 @@
    "err": 1
   },
   "solana-rpc.publicnode.com": {
-   "ok_rate": 0.33,
+   "ok_rate": 0.2,
    "ms": 73,
-   "err": 2
+   "err": 4
   }
  },
  "backtest": {
@@ -944,14 +944,14 @@
  },
  "speed": {
   "decision_s": {
-   "avg": 0.39,
-   "p90": 0.44,
-   "n": 44
+   "avg": 0.32,
+   "p90": 0.43,
+   "n": 101
   },
   "deep_check_s": {
-   "avg": 0.1,
-   "max": 4.49,
-   "n": 82
+   "avg": 0.0,
+   "max": 0.11,
+   "n": 100
   },
   "inflight": 0,
   "workers": 6,
@@ -1111,31 +1111,17 @@
   "at": "22:05"
  },
  "paper": true,
- "updated_at": "2026-11-29T06:06:59+00:00",
+ "updated_at": "2026-11-29T06:11:35+00:00",
  "heartbeat": {
-  "at": "2026-11-29T06:06:59+00:00",
+  "at": "2026-11-29T06:11:35+00:00",
   "runner_alive": true,
-  "runner_last_beat_s": 1,
+  "runner_last_beat_s": 3,
   "pending_entries": 0,
-  "live_feed": true,
-  "live_feed_events": 0,
+  "live_feed": false,
+  "live_feed_events": 2,
   "publish_every_s": 180
  },
  "ryder_events": [
-  {
-   "id": 386372,
-   "t": 1795927957,
-   "kind": "rug_dodged",
-   "sym": "NVIDIA CAT",
-   "reason": "lp_locked"
-  },
-  {
-   "id": 386390,
-   "t": 1795927992,
-   "kind": "rug_dodged",
-   "sym": "FSD V15",
-   "reason": "lp_locked"
-  },
   {
    "id": 386694,
    "t": 1795932345,
@@ -1200,19 +1186,19 @@
  },
  "skip_tally": {
   "hours": 24,
-  "total": 10401,
+  "total": 10288,
   "buckets": [
    [
     "Volume too low",
-    8593
+    8501
    ],
    [
     "Liquidity too low",
-    1365
+    1350
    ],
    [
     "No socials",
-    159
+    155
    ],
    [
     "Copycat / scam name",
@@ -1220,7 +1206,7 @@
    ],
    [
     "LP not locked",
-    153
+    151
    ],
    [
     "Bundled / top holders",
